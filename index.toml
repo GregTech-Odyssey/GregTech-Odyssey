@@ -573,6 +573,22 @@ file = "config/openloader/data/data/pack.mcmeta"
 hash = "c1f4096060432fc606b51342f6479e5bad701fe36dcea1db5b793cc047b255f4"
 
 [[files]]
+file = "config/openloader/resources/gto_i18n/assets/gtocore/lang/en_us.json"
+hash = "e2a2d44c0e9d2f116f5ab674ad74221a06c3f9b7dc257a07b57ea58ce71b8365"
+
+[[files]]
+file = "config/openloader/resources/gto_i18n/assets/gtocore/lang/ja_jp.json"
+hash = "300323207cef292b80f4eef8c09a0c284f2e75517461c3cd97cce5662088daf8"
+
+[[files]]
+file = "config/openloader/resources/gto_i18n/assets/gtocore/lang/ru_ru.json"
+hash = "de0868a0f30e81565dbbf286b53dbc9baf0732e02a4a36e030b60bd65ba87478"
+
+[[files]]
+file = "config/openloader/resources/gto_i18n/pack.mcmeta"
+hash = "d0f317a154a6e45b86500707108fda3919e038c9bf83420d8909d846ef5bcd51"
+
+[[files]]
 file = "config/openloader/resources/quests/assets/ae2/textures/logo_appied_energistics.png"
 hash = "2e113e94b06f0ec198b8faa2cd4c58f937ccfffc0a6db7aaeaf8fc4bce1599f0"
 
