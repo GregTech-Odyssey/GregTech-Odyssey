@@ -29,10 +29,6 @@ file = "config/aiimprovements-common.toml"
 hash = "70dd0c9f135edf560dd337aa40e38b3cce2e9a0a3499d068814fdd9ed56be167"
 
 [[files]]
-file = "config/alltheleaks.json"
-hash = "dc8210666de3b97c04111ece51de8cfd1df0ac64073c4b8c9110958d1ed14bf5"
-
-[[files]]
 file = "config/apotheosis/adventure.cfg"
 hash = "622e09e564b71080e3d7693ff6ec8c8cfff0e4d643669208516d054595f33f1f"
 
@@ -1629,11 +1625,6 @@ metafile = true
 [[files]]
 file = "mods/ai-improvements.pw.toml"
 hash = "46482e5e82653f652ee372f2425f32acbaa4abe8e0cb996719f31f77e06cad6d"
-metafile = true
-
-[[files]]
-file = "mods/alltheleaks.pw.toml"
-hash = "ade3b812d95faf58feb0b0f1d684a31708a60767f7056cfa48685dc8b72908aa"
 metafile = true
 
 [[files]]
