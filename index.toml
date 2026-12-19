@@ -569,6 +569,22 @@ file = "config/openloader/data/data/pack.mcmeta"
 hash = "c1f4096060432fc606b51342f6479e5bad701fe36dcea1db5b793cc047b255f4"
 
 [[files]]
+file = "config/openloader/resources/gto_i18n/assets/gtocore/lang/en_us.json"
+hash = "d7c49dfe7aadb912d48639fda6207d8098693636f42fecc9ef905c5404d09005"
+
+[[files]]
+file = "config/openloader/resources/gto_i18n/assets/gtocore/lang/ja_jp.json"
+hash = "f42ed7db4e9dc4a99e438acdb0a2a62ff4d674d5d96e39e5a9e6b1b5325e3866"
+
+[[files]]
+file = "config/openloader/resources/gto_i18n/assets/gtocore/lang/ru_ru.json"
+hash = "2c47acd85e292e0a468bff352ef207936bf11c395a3e8d7f554052fe94ef49e9"
+
+[[files]]
+file = "config/openloader/resources/gto_i18n/pack.mcmeta"
+hash = "d0f317a154a6e45b86500707108fda3919e038c9bf83420d8909d846ef5bcd51"
+
+[[files]]
 file = "config/openloader/resources/quests/assets/ae2/textures/logo_appied_energistics.png"
 hash = "2e113e94b06f0ec198b8faa2cd4c58f937ccfffc0a6db7aaeaf8fc4bce1599f0"
 
@@ -799,14 +815,6 @@ hash = "d3386e5892d0b533702f1d1d17108647111bc551c6052b5199a0eb47101b9164"
 [[files]]
 file = "config/openloader/resources/resources/assets/gtceu/textures/block/multiblock/electric_blast_furnace/overlay_front_paused_emissive.png"
 hash = "0adc059a95267b09d3e73d327d1845651d2be6669bc7a5ce3d2a13509074a0ac"
-
-[[files]]
-file = "config/openloader/resources/resources/assets/gtocore/lang/en_us.json"
-hash = "3a73e47a36ebcebcdbb2b9dcae11122c881ba27a110e9c54517178eee611f734"
-
-[[files]]
-file = "config/openloader/resources/resources/assets/gtocore/lang/zh_cn.json"
-hash = "32ed8306b9a628c42193b103a35d8f557130e3771c9a373e6ca18f6483e660dd"
 
 [[files]]
 file = "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t0.png"
