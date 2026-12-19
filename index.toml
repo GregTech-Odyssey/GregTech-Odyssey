@@ -29,10 +29,6 @@ file = "config/aiimprovements-common.toml"
 hash = "70dd0c9f135edf560dd337aa40e38b3cce2e9a0a3499d068814fdd9ed56be167"
 
 [[files]]
-file = "config/alltheleaks.json"
-hash = "dc8210666de3b97c04111ece51de8cfd1df0ac64073c4b8c9110958d1ed14bf5"
-
-[[files]]
 file = "config/apotheosis/adventure.cfg"
 hash = "622e09e564b71080e3d7693ff6ec8c8cfff0e4d643669208516d054595f33f1f"
 
@@ -667,10 +663,6 @@ hash = "6eb54e3081d59be2574b7134fb9913b4dab1df3669930ce7002bfbf74c2e21be"
 [[files]]
 file = "config/openloader/resources/resources/assets/ae2/lang/zh_tw.json"
 hash = "a4cebbfbdbdd480f2d818165148c93f6e1a71de57c5c3203f58ea06cce30a6da"
-
-[[files]]
-file = "config/openloader/resources/resources/assets/ae2/textures/guis/pattern_modes.png"
-hash = "de819a4207ff5c67cb6b3d74b7614529fed4fc9f5b274b92e27b9e601065e726"
 
 [[files]]
 file = "config/openloader/resources/resources/assets/ae2insertexportcard/lang/zh_cn.json"
@@ -1629,11 +1621,6 @@ hash = "e4564f276b8b791dc88790d5edd7654b649e50e2be59bc264986b38d70118b79"
 metafile = true
 
 [[files]]
-file = "mods/ae2-import-export-card.pw.toml"
-hash = "bcd1578731c0bd30fc4dfb807b42ffb2e9440820cda258a4b2600b29b71faf21"
-metafile = true
-
-[[files]]
 file = "mods/ae2-network-analyser.pw.toml"
 hash = "8d6995f389daa5618c7143b94ff7fa60b100b2819821c7e9ec43370200a9a7b8"
 metafile = true
@@ -1646,11 +1633,6 @@ metafile = true
 [[files]]
 file = "mods/ai-improvements.pw.toml"
 hash = "46482e5e82653f652ee372f2425f32acbaa4abe8e0cb996719f31f77e06cad6d"
-metafile = true
-
-[[files]]
-file = "mods/alltheleaks.pw.toml"
-hash = "ade3b812d95faf58feb0b0f1d684a31708a60767f7056cfa48685dc8b72908aa"
 metafile = true
 
 [[files]]
@@ -1676,11 +1658,6 @@ metafile = true
 [[files]]
 file = "mods/applied-energistics-2-gto-edition.pw.toml"
 hash = "4efd62b66f072aa3c282c352bfb903f31f953de68880c64356190f3d7ce15cd8"
-metafile = true
-
-[[files]]
-file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
-hash = "f3ddc5ed65361138c4c66fd4abd05b6050b24362dc7bb83a5ca54eafb74dd181"
 metafile = true
 
 [[files]]
@@ -2129,11 +2106,6 @@ metafile = true
 [[files]]
 file = "mods/measurements.pw.toml"
 hash = "bc7751a3a297b04dc87a9a3ae845e6248e72597252103307731cc1e205682213"
-metafile = true
-
-[[files]]
-file = "mods/merequester.pw.toml"
-hash = "edd3084dd2c10ae697ace9bb2c6a249c6a9d4d92a6d02247169fdab60e55b286"
 metafile = true
 
 [[files]]
