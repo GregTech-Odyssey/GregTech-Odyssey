@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://gtodyssey.com/">Website</a> ·
-  <a href="https://gtodyssey.com/en-us/start">How to Play</a> ·
+  <a href="https://gtodyssey.com/articles/c1f8b283-dbe1-433f-aaaf-ec023e90379f?locale=en">How to Play</a> ·
   <a href="https://github.com/GregTech-Odyssey/GregTech-Odyssey/releases">Download</a> ·
   <a href="https://github.com/GregTech-Odyssey/GregTech-Odyssey/issues">Report an Issue</a>
 </p>
@@ -29,7 +29,7 @@ GregTech Odyssey (GTO) is a tech-oriented modpack built around GregTech Modern. 
 
 ## Getting Started
 
-New players should start with [How to Play](https://gtodyssey.com/en-us/start) on our website.
+New players should start with [How to Play](https://gtodyssey.com/articles/c1f8b283-dbe1-433f-aaaf-ec023e90379f?locale=en) on our website.
 
 ### Download from Releases (Recommended)
 

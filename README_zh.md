@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://gtodyssey.com/">官方网站</a> ·
-  <a href="https://gtodyssey.com/zh-hans/start/">开始游玩</a> ·
+  <a href="https://gtodyssey.com/articles/c1f8b283-dbe1-433f-aaaf-ec023e90379f?locale=zh">开始游玩</a> ·
   <a href="https://github.com/GregTech-Odyssey/GregTech-Odyssey/releases">下载</a> ·
   <a href="https://github.com/GregTech-Odyssey/GregTech-Odyssey/issues">反馈问题</a>
 </p>
@@ -29,7 +29,7 @@ GregTech Odyssey（GTO）是一个以现代格雷（GregTech Modern）为核心�
 
 ## 开始游玩
 
-新手入门请看官网的 [开始游玩 GTO](https://gtodyssey.com/zh-hans/start/)。
+新手入门请看官网的 [开始游玩 GTO](https://gtodyssey.com/articles/c1f8b283-dbe1-433f-aaaf-ec023e90379f?locale=zh)。
 
 ### 从 Releases 下载（推荐）
 
