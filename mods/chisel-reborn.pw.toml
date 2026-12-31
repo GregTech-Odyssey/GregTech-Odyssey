@@ -1,14 +1,15 @@
 name = "Chisel Reborn [Forge/Fabric/NeoForge]"
-filename = "chisel-forge-2.0.0+mc1.20.1.jar"
+filename = "chisel-forge-2.0.1-mc1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c90e989d1f002b70bbe41234f0208c927159e39f"
-url = "https://edge.forgecdn.net/files/6266/130/chisel-forge-2.0.0+mc1.20.1.jar"
+hash = "c890d7c12995c6ab8279f3e2f90633aaa964c45b"
+mode = "metadata:curseforge"
 
+[update]
 [update.curseforge]
-file-id = 6266130
+file-id = 10606723
 project-id = 551763
 
 [option]

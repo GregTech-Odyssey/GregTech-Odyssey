@@ -1,0 +1,13 @@
+name = "Native Notifications"
+filename = "nativenotifications-1.20.1-26.12.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aa319eb5b4c7f09e6f0ba9949d5a6c0b587ad244"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10727730
+project-id = 1918291

@@ -1,13 +1,13 @@
 name = "GeckoLib"
-filename = "geckolib-forge-1.20.1-4.8.4.jar"
+filename = "geckolib-forge-1.20.1-4.8.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "81982cc287f80ffabb2fd36d22cc95e4255c739d"
+hash = "ca68c29d37e658d25e4281194b2b94d980268d89"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8285794
+file-id = 9842853
 project-id = 388172

@@ -1,13 +1,13 @@
 name = "Fast Recipe Search"
-filename = "fastrecipesearch-1.20.1-26.8.4-forge.jar"
+filename = "fastrecipesearch-1.20.1-26.12.1-forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3a61263d84e0843901627569c62f79a258a58acd"
+hash = "8712075ff2b36aa9efbc1f1cdf095aa248b41898"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8737025
+file-id = 10727973
 project-id = 1406509

@@ -1,13 +1,13 @@
 name = "Client Tweaks"
-filename = "clienttweaks-forge-1.20.1-11.1.11.jar"
+filename = "clienttweaks-forge-1.20.1-11.1.12.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "44ba32aeda5fef2c491c87f8447f27bb2fac4373"
+hash = "f30658eb2bf3efb30998b4f8e5284a506a2ff893"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8697032
+file-id = 10031294
 project-id = 251407

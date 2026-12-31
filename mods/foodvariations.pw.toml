@@ -1,13 +1,13 @@
 name = "Spice of Life: Classic Edition"
-filename = "spiceoflife_classic-forge-2.13.jar"
+filename = "spiceoflife_classic-forge-2.16.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d0ed921636aba3c8a235e14187747dce8300f88c"
+hash = "627b2ff68b3a6deb35b36ed1c6ea7985853ed8ce"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8832188
+file-id = 9422117
 project-id = 1109288

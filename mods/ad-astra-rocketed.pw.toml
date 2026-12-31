@@ -1,12 +1,13 @@
 name = "Ad Astra: Rocketed"
-filename = "ad_astra_rocketed-forge-1.20.1-1.0.5.jar"
+filename = "ad_astra_rocketed-forge-1.20.1-1.1.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "98fc9803159d69612168211ed690683b4ce5e9fb"
-url = "https://edge.forgecdn.net/files/5245/376/ad_astra_rocketed-forge-1.20.1-1.0.5.jar"
+hash = "175fc4b6d03d463e86ace67b6e6e7a4634be607b"
+mode = "metadata:curseforge"
 
+[update]
 [update.curseforge]
-file-id = 5245376
+file-id = 10317013
 project-id = 996980
