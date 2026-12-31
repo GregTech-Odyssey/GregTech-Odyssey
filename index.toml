@@ -66,7 +66,7 @@ hash = "f5bf3e5861eaba33589492d32c94a7aba08639f9bd44911ab386dce676fa54b1"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "90cfa98e0e4c6c173d519ad5ed25b6fb0b1f84fd20f8fb7f9be59a5a89cc4512"
+hash = "648dff71253e54d38a747c093832e089b3757f402e20417d1ab2bc7013c05f64"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -1950,11 +1950,6 @@ metafile = true
 [[files]]
 file = "mods/ferritecore.pw.toml"
 hash = "8b041cd021d902d193ae2a3da1e102f88b36bae151983b1af2d8c9e1f7ad5077"
-metafile = true
-
-[[files]]
-file = "mods/findme.pw.toml"
-hash = "3ed5a12bb390e00f10899c409ee668f755798fbd3c02ec1641500dea555a76b8"
 metafile = true
 
 [[files]]
