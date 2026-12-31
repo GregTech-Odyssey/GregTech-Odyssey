@@ -2187,6 +2187,11 @@ hash = "6784868f7f8cdf15bcae5dadeff2651712e78fe3bb7a699c0664ddff7ebab8b7"
 metafile = true
 
 [[files]]
+file = "mods/native-notifications.pw.toml"
+hash = "928b1df63c4fc1fceadd4f5c847e26b942bea56e39667586e2ed51da48d618bc"
+metafile = true
+
+[[files]]
 file = "mods/natures-compass.pw.toml"
 hash = "937c7ae4c8274ee0717546a2ca736099b1640a178b8f06027f62ca310517e413"
 metafile = true
