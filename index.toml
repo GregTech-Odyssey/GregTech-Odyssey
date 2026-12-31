@@ -2252,6 +2252,11 @@ hash = "719996cd042f205f8a4f14c9542246a1b4d7eed2dda838d3de6b10c1a3bdb7df"
 metafile = true
 
 [[files]]
+file = "mods/range-lens.pw.toml"
+hash = "c6579850090266f982d5756d4bbca2af497ac2d6fca0c7606ea3fde371963293"
+metafile = true
+
+[[files]]
 file = "mods/redirector.pw.toml"
 hash = "598583e7acba1c7e5e322c5fb3e737feba1ae2b18ee84db2e1675c6ad78f76fd"
 metafile = true
