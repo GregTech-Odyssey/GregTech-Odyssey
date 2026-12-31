@@ -1,13 +1,13 @@
 name = "Jade 🔍"
-filename = "Jade-1.20.1-Forge-11.13.3.jar"
+filename = "Jade-1.20.1-Forge-11.13.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d08e64e66521d69e083c8525f1fc507f1c202384"
+hash = "bc2a19b911ac6c7c13db8454cd58e92639ec2bb5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8479276
+file-id = 10373603
 project-id = 324717

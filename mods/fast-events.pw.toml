@@ -1,13 +1,13 @@
 name = "Fast Events"
-filename = "fastevents-1.20-26.10.1.jar"
+filename = "fastevents-forge-1.20.1-26.12.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3f1d3045e621b4beb196c7c8608c2ac209e72326"
+hash = "1a6092703c1200d3b90681a02bc49f6229203e42"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9327527
+file-id = 10727612
 project-id = 1766229

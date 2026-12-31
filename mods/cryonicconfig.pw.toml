@@ -1,12 +1,13 @@
 name = "Cryonic Config"
-filename = "cryonicconfig-forge-1.0.0+mc1.20.1.jar"
+filename = "cryonicconfig-forge-1.0.2-mc1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "852d32a59486f1bf13faa70c63c7a6fba28091a5"
-url = "https://edge.forgecdn.net/files/6247/797/cryonicconfig-forge-1.0.0+mc1.20.1.jar"
+hash = "d5082854df2fe56b0baf8dc77caa62b3a8bd4961"
+mode = "metadata:curseforge"
 
+[update]
 [update.curseforge]
-file-id = 6247797
+file-id = 10630948
 project-id = 1208896

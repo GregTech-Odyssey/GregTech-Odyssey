@@ -1,14 +1,15 @@
 name = "Factory Blocks [Forge/Fabric/NeoForge]"
-filename = "factory_blocks-forge-1.4.0+mc1.20.1.jar"
+filename = "factory_blocks-forge-1.4.3-mc1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1d5b4e5694a141952be0460dd85c286ea31d0d5e"
-url = "https://edge.forgecdn.net/files/6267/781/factory_blocks-forge-1.4.0+mc1.20.1.jar"
+hash = "0b923535586f39b905d189510825b7964535610d"
+mode = "metadata:curseforge"
 
+[update]
 [update.curseforge]
-file-id = 6267781
+file-id = 10608414
 project-id = 640001
 
 [option]
